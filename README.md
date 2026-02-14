@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **princekumarjha1119@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
+- 🔭 **I’m currently working on:** Real-world web development projects to strengthen my frontend & backend skills
 - 🌱 **I’m currently learning:** Data Structures & Algorithms (Java) and Advanced JavaScript
 - 👯 **I’m looking to collaborate on:** Web Development Projects (Frontend / JavaScript Based Projects)
 - 🤔 **I’m looking for help with:** Frontend Development
